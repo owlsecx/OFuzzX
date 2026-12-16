@@ -19,8 +19,7 @@ template · markers · mutations · anomaly scoring · recursion · reflection �
 
 ---
 
-> ⚠️ **AUTHORISED SECURITY TESTING ONLY.** Fuzz only targets you own or have
-> written permission to test. OFuzzX is detection-only and rate-limited by design.
+> ⚠️ **AUTHORISED USE ONLY** — Fuzz only targets you own or have written permission to test. OFuzzX is detection-only and rate-limited by design. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -58,6 +57,12 @@ TXT/CSV/JSON reports round it out, all on the standard library.
 - Quick scan, single-request test, mutation preview, wordlist viewer
 - Reports: **TXT · CSV · JSON**; `--self-test` offline sanity check
 - Interactive menu TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
