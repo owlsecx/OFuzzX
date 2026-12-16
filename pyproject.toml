@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ofuzzx"
+version = "1.0"
+description = "HTTP parameter & path fuzzer — a focused, detection-only web fuzzer with template + markers, a mutation engine, baseline calibration and response scoring, reflection and error-signature heuristics, threaded fuzz jobs with a token-bucket rate limiter, light recursion, and TXT/CSV/JSON reports; modules for path/parameter/header/body fuzzing, quick scan, single request and mutation preview"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["http", "fuzzer", "web", "parameter", "path", "fuzzing", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OFuzzX = "ofuzzx.entry_point:main"
+
+[tool.setuptools]
+packages = ["ofuzzx"]

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OFuzzX
+GenericName=HTTP Parameter & Path Fuzzer
+Comment=Focused HTTP fuzzer — template/markers, mutations, baseline + anomaly scoring, reflection & error-signature detection, recursion, TXT/CSV/JSON reports
+Exec=x-terminal-emulator -e bash -c "OFuzzX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OAttack;
+Keywords=OFuzzX;owlsec;http;fuzzer;web;parameter;path;fuzzing;
+StartupNotify=true
